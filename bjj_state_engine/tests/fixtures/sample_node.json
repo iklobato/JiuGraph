@@ -1,0 +1,62 @@
+{
+  "node_id": "n0",
+  "position_family": "CLOSED_GUARD",
+  "timestamp": 0.0,
+  "fighters": {
+    "A": {
+      "whole_state": {
+        "torso_posture": "NEUTRAL",
+        "torso_orientation": "SQUARE",
+        "torso_weight_bias": "CENTERED",
+        "head_posture": "NEUTRAL",
+        "head_connection": "NONE"
+      },
+      "members_position": {
+        "RA": {"role": "GRIP", "contact": "OPP_WRIST", "grip": "WRIST", "structure": ["ELBOW_BENT"], "risks": []},
+        "LA": {"role": "FRAME", "contact": "OPP_NECK", "grip": "NONE", "structure": ["ELBOW_BENT"], "risks": []},
+        "RL": {"role": "HOOK_INSIDE", "contact": "OPP_HIP", "structure": ["KNEE_BENT"], "risks": []},
+        "LL": {"role": "HOOK_INSIDE", "contact": "OPP_HIP", "structure": ["KNEE_BENT"], "risks": []},
+        "TORSO": {"structure": [], "risks": []},
+        "HEAD": {"structure": [], "risks": []}
+      },
+      "members_possibilities": {
+        "RA": ["BREAK_GRIP", "REACH_COLLAR"],
+        "LA": ["FRAME_NECK"],
+        "RL": ["CLAMP_TIGHTER", "OPEN_GUARD"],
+        "LL": ["CLAMP_TIGHTER"],
+        "TORSO": ["HIP_ESCAPE", "ANGLE_LEFT"],
+        "HEAD": ["CHIN_TUCK"]
+      },
+      "members_blocked": {"RA": false, "LA": false, "RL": false, "LL": false, "TORSO": false, "HEAD": false}
+    },
+    "B": {
+      "whole_state": {
+        "torso_posture": "NEUTRAL",
+        "torso_orientation": "SQUARE",
+        "torso_weight_bias": "CENTERED",
+        "head_posture": "NEUTRAL",
+        "head_connection": "NONE"
+      },
+      "members_position": {
+        "RA": {"role": "FREE", "contact": "NONE", "grip": "NONE", "structure": [], "risks": []},
+        "LA": {"role": "FREE", "contact": "NONE", "grip": "NONE", "structure": [], "risks": []},
+        "RL": {"role": "BASE", "contact": "OPP_HIP", "structure": ["KNEE_BENT"], "risks": []},
+        "LL": {"role": "BASE", "contact": "OPP_HIP", "structure": ["KNEE_BENT"], "risks": []},
+        "TORSO": {"structure": [], "risks": []},
+        "HEAD": {"structure": [], "risks": []}
+      },
+      "members_possibilities": {
+        "RA": ["POST_ON_MAT"],
+        "LA": ["POST_ON_MAT"],
+        "RL": ["BASE_WIDER"],
+        "LL": ["BASE_WIDER"],
+        "TORSO": ["POSTURE_UP"],
+        "HEAD": ["POST_HEAD"]
+      },
+      "members_blocked": {"RA": false, "LA": false, "RL": false, "LL": false, "TORSO": false, "HEAD": false}
+    }
+  },
+  "interlocks_used": ["INSIDE_HOOK"],
+  "labels": {"macro_position": "CLOSED_GUARD", "threat_tags": []},
+  "meta": {"source_video_id": "vid0", "frame_idx": 0, "annotator_id": "ann0", "schema_version": "1.0.0"}
+}

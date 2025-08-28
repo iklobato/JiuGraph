@@ -1,0 +1,28 @@
+{
+  "edge_id": "e0",
+  "from_node": "n0",
+  "to_node": "n1",
+  "actor": "A",
+  "deltas": {
+    "A": {
+      "RA": ["BREAK_GRIP"],
+      "LA": [],
+      "RL": ["CLAMP_TIGHTER"],
+      "LL": [],
+      "TORSO": ["ANGLE_LEFT"],
+      "HEAD": []
+    },
+    "B": {
+      "RA": ["ROLE:FREE"],
+      "LA": [],
+      "RL": [],
+      "LL": [],
+      "TORSO": ["TORSO_POSTURE:TALL"],
+      "HEAD": []
+    }
+  },
+  "interlocks_add": ["INSIDE_HOOK"],
+  "interlocks_del": [],
+  "edge_label": "A clamps and angles",
+  "quality": {"is_success": true, "advantage_delta": 0.1}
+}

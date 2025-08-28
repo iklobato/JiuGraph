@@ -1,0 +1,28 @@
+# Environments
+.venv/
+env/
+venv/
+
+# Python cache and build
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+bjj_state_engine/bjj_state_engine.egg-info/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Generated artifacts from pipeline
+model.pt
+node.json
+prediction.json
+synth.jsonl
+
